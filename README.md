@@ -21,6 +21,23 @@ Visitors enter a Document ID into a verification form. The plugin looks up the r
 
 A valid/expired/revoked result displays the full document profile: recipient, document type, issuing authority, course/subject, grade, performance, dates, categories, remarks, contact info, and an optional download link to the original file (PDF/JPG).
 
+## Screenshots
+
+### Verification Form
+![Verification Page](UI/Verification%20Page.png)
+
+### Valid Document
+![Valid](UI/Valid.png)
+
+### Expired Document
+![Expired](UI/Expired.png)
+
+### Revoked Document
+![Revoked](UI/Revoked.png)
+
+### Document Not Found / Invalid
+![Invalid](UI/Invalid.png)
+
 ## Key Features
 
 - **Modern verification portal** — Card-based UI with status banners, monospace ID strip, detail rows, category chips, remarks box, and a file download button. Fully responsive and color-customizable.
