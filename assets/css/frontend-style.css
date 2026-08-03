@@ -1,0 +1,564 @@
+/**
+ * 24TT Document Verifier — Frontend Styles (Redesign)
+ *
+ * Mirrors ttdvr-frontend-redesign.html. Class names are prefixed with
+ * `ttdvr-` to avoid collisions with theme styles.
+ *
+ * Dynamic branding is injected via wp_add_inline_style() as CSS custom
+ * properties: --ttdvr-bg-color, --ttdvr-btn-color, --ttdvr-btn-hover-color.
+ */
+
+/* ------------------------------------------------------------------ *
+ * Design tokens
+ * ------------------------------------------------------------------ */
+:root {
+    /* Dynamic branding (overridden inline by the plugin) */
+    --ttdvr-bg-color: #f4f6f9;
+    --ttdvr-btn-color: #0e7490;
+    --ttdvr-btn-hover-color: #155e75;
+
+    /* Map dynamic brand onto design tokens */
+    --brand: var(--ttdvr-btn-color);
+    --brand-dark: var(--ttdvr-btn-hover-color);
+    --bg: var(--ttdvr-bg-color);
+
+    /* Neutral palette */
+    --card: #ffffff;
+    --ink: #0f172a;
+    --muted: #64748b;
+    --faint: #94a3b8;
+    --line: #e8edf3;
+
+    /* Status palette */
+    --green-bg: #ecfdf5;  --green-soft: #d1fae5; --green: #059669; --green-deep: #047857;
+    --orange-bg: #fff7ed; --orange-soft: #ffedd5; --orange: #ea580c; --orange-deep: #c2410c;
+    --red-bg: #fef2f2;    --red-soft: #fee2e2;    --red: #dc2626;   --red-deep: #b91c1c;
+
+    --radius: 18px;
+    --shadow: 0 1px 2px rgba(15, 23, 42, .04), 0 12px 32px -12px rgba(15, 23, 42, .12);
+}
+
+/* ------------------------------------------------------------------ *
+ * Page layout
+ * ------------------------------------------------------------------ */
+.ttdvr-page {
+    display: flex;
+    justify-content: center;
+    padding: 56px 20px 80px;
+    background: var(--bg);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+}
+
+.ttdvr-page *,
+.ttdvr-page *::before,
+.ttdvr-page *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.ttdvr-wrap {
+    width: 100%;
+    max-width: 620px;
+}
+
+/* ------------------------------------------------------------------ *
+ * Card
+ * ------------------------------------------------------------------ */
+.ttdvr-card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+}
+
+.ttdvr-card-head {
+    padding: 34px 34px 26px;
+    text-align: center;
+    border-bottom: 1px solid var(--line);
+    background: linear-gradient(180deg, #fbfdff 0%, #ffffff 100%);
+}
+
+.ttdvr-head-icon {
+    width: 52px;
+    height: 52px;
+    margin: 0 auto 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--brand), var(--brand-dark));
+    border-radius: 14px;
+    box-shadow: 0 8px 20px -6px rgba(14, 116, 144, .45);
+}
+
+.ttdvr-head-icon svg {
+    width: 26px;
+    height: 26px;
+    stroke: #fff;
+}
+
+.ttdvr-card-title {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -.02em;
+    color: var(--ink);
+}
+
+.ttdvr-card-subtitle {
+    margin-top: 6px;
+    font-size: 13.5px;
+    color: var(--muted);
+}
+
+/* ------------------------------------------------------------------ *
+ * Search form
+ * ------------------------------------------------------------------ */
+.ttdvr-card-body {
+    padding: 28px 34px 34px;
+}
+
+.ttdvr-field-label {
+    display: block;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 8px;
+    letter-spacing: .01em;
+}
+
+.ttdvr-search-row {
+    display: flex;
+    gap: 10px;
+    align-items: stretch;
+}
+
+.ttdvr-search-row .components-base-control,
+.ttdvr-search-row .components-base-control__field {
+    margin: 0;
+}
+
+.ttdvr-search-input {
+    flex: 1;
+    min-width: 0;
+    font: 500 15px 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    padding: 13px 16px;
+    border: 1.5px solid #dbe3ec;
+    border-radius: 12px;
+    background: #fbfcfe;
+    color: var(--ink);
+    transition: border-color .15s ease, box-shadow .15s ease, background .15s ease;
+    outline: none;
+}
+
+.ttdvr-search-input::placeholder {
+    color: var(--faint);
+    font-weight: 400;
+}
+
+.ttdvr-search-input:focus {
+    border-color: var(--brand);
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(14, 116, 144, .12);
+}
+
+/* ------------------------------------------------------------------ *
+ * Buttons
+ * ------------------------------------------------------------------ */
+.ttdvr-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font: 600 14.5px 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    padding: 13px 22px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform .12s ease, box-shadow .15s ease, background .15s ease;
+    white-space: nowrap;
+    text-decoration: none;
+}
+
+.ttdvr-btn:active {
+    transform: translateY(1px);
+}
+
+.ttdvr-btn-primary {
+    background: var(--brand);
+    color: #fff;
+    box-shadow: 0 6px 16px -6px rgba(14, 116, 144, .5);
+}
+
+.ttdvr-btn-primary:hover,
+.ttdvr-btn-primary:focus {
+    background: var(--brand-dark);
+    color: #fff;
+}
+
+.ttdvr-btn svg {
+    width: 16px;
+    height: 16px;
+    flex: none;
+}
+
+/* ------------------------------------------------------------------ *
+ * Result — shared
+ * ------------------------------------------------------------------ */
+.ttdvr-result {
+    margin-top: 26px;
+    animation: ttdvr-rise .35s cubic-bezier(.2, .8, .3, 1);
+}
+
+@keyframes ttdvr-rise {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: none; }
+}
+
+.ttdvr-status-banner {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px 20px;
+    border-radius: 14px 14px 0 0;
+    border: 1px solid var(--line);
+    border-bottom: none;
+}
+
+.ttdvr-status-icon {
+    flex: none;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ttdvr-status-icon svg {
+    width: 21px;
+    height: 21px;
+    stroke: #fff;
+}
+
+.ttdvr-status-text h3 {
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: -.01em;
+}
+
+.ttdvr-status-text p {
+    font-size: 12.5px;
+    margin-top: 2px;
+}
+
+/* Valid */
+.ttdvr-banner--valid { background: var(--green-bg); }
+.ttdvr-banner--valid .ttdvr-status-icon {
+    background: var(--green);
+    box-shadow: 0 6px 14px -4px rgba(5, 150, 105, .5);
+}
+.ttdvr-banner--valid .ttdvr-status-text h3 { color: var(--green-deep); }
+.ttdvr-banner--valid .ttdvr-status-text p  { color: var(--green); }
+
+/* Expired */
+.ttdvr-banner--expired { background: var(--orange-bg); }
+.ttdvr-banner--expired .ttdvr-status-icon {
+    background: var(--orange);
+    box-shadow: 0 6px 14px -4px rgba(234, 88, 12, .5);
+}
+.ttdvr-banner--expired .ttdvr-status-text h3 { color: var(--orange-deep); }
+.ttdvr-banner--expired .ttdvr-status-text p  { color: var(--orange); }
+
+/* Invalid + Revoked (same red scheme) */
+.ttdvr-banner--invalid,
+.ttdvr-banner--revoked { background: var(--red-bg); }
+.ttdvr-banner--invalid .ttdvr-status-icon,
+.ttdvr-banner--revoked .ttdvr-status-icon {
+    background: var(--red);
+    box-shadow: 0 6px 14px -4px rgba(220, 38, 38, .5);
+}
+.ttdvr-banner--invalid .ttdvr-status-text h3,
+.ttdvr-banner--revoked .ttdvr-status-text h3 { color: var(--red-deep); }
+.ttdvr-banner--invalid .ttdvr-status-text p,
+.ttdvr-banner--revoked .ttdvr-status-text p  { color: var(--red); }
+
+.ttdvr-result-body {
+    border: 1px solid var(--line);
+    border-radius: 0 0 14px 14px;
+    background: #fff;
+    overflow: hidden;
+}
+
+/* ------------------------------------------------------------------ *
+ * ID strip
+ * ------------------------------------------------------------------ */
+.ttdvr-id-strip {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 14px 20px;
+    background: #f8fafc;
+    border-bottom: 1px solid var(--line);
+}
+
+.ttdvr-id-strip .ttdvr-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--faint);
+}
+
+.ttdvr-id-strip .ttdvr-value {
+    font-family: 'JetBrains Mono', 'SF Mono', Monaco, Menlo, Consolas, monospace;
+    font-size: 14.5px;
+    font-weight: 600;
+    color: var(--ink);
+    overflow-wrap: anywhere;
+}
+
+/* ------------------------------------------------------------------ *
+ * Badge
+ * ------------------------------------------------------------------ */
+.ttdvr-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    padding: 5px 11px;
+    border-radius: 999px;
+}
+
+.ttdvr-badge .ttdvr-badge-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+}
+
+.ttdvr-badge--valid   { background: var(--green-soft);  color: var(--green-deep); }
+.ttdvr-badge--valid .ttdvr-badge-dot   { background: var(--green); }
+
+.ttdvr-badge--expired { background: var(--orange-soft); color: var(--orange-deep); }
+.ttdvr-badge--expired .ttdvr-badge-dot { background: var(--orange); }
+
+.ttdvr-badge--invalid,
+.ttdvr-badge--revoked { background: var(--red-soft);    color: var(--red-deep); }
+.ttdvr-badge--invalid .ttdvr-badge-dot,
+.ttdvr-badge--revoked .ttdvr-badge-dot { background: var(--red); }
+
+/* ------------------------------------------------------------------ *
+ * Details list
+ * ------------------------------------------------------------------ */
+.ttdvr-details {
+    padding: 6px 20px;
+    margin: 0;
+}
+
+.ttdvr-detail-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 20px;
+    padding: 12px 0;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.ttdvr-detail-row:last-child {
+    border-bottom: none;
+}
+
+.ttdvr-detail-row dt {
+    flex: none;
+    font-size: 12.5px;
+    font-weight: 500;
+    color: var(--muted);
+}
+
+.ttdvr-detail-row dd {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--ink);
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.ttdvr-detail-row dd.ttdvr-mono {
+    font-family: 'JetBrains Mono', 'SF Mono', Monaco, Menlo, Consolas, monospace;
+    font-size: 13px;
+}
+
+.ttdvr-contact-link {
+    color: var(--brand-dark);
+    text-decoration: none;
+    border-bottom: 1px dotted #b6cdd6;
+    transition: color .15s ease, border-color .15s ease;
+}
+
+.ttdvr-contact-link:hover,
+.ttdvr-contact-link:focus {
+    color: var(--brand);
+    border-bottom-color: var(--brand);
+}
+
+.ttdvr-cat-chips {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+.ttdvr-chip {
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: #eef2f7;
+    color: #475569;
+    border: 1px solid #e2e8f0;
+}
+
+/* ------------------------------------------------------------------ *
+ * File action + remarks
+ * ------------------------------------------------------------------ */
+.ttdvr-result-actions {
+    padding: 16px 20px;
+    border-top: 1px solid var(--line);
+    background: #fbfcfe;
+}
+
+.ttdvr-btn-file {
+    width: 100%;
+    background: #fff;
+    color: var(--brand-dark);
+    border: 1.5px solid #cfe3ea;
+}
+
+.ttdvr-btn-file:hover,
+.ttdvr-btn-file:focus {
+    background: #f0f9fb;
+    border-color: var(--brand);
+    color: var(--brand-dark);
+}
+
+.ttdvr-btn-file svg {
+    stroke: var(--brand);
+}
+
+.ttdvr-remarks {
+    margin: 0 20px 20px;
+    padding: 14px 16px;
+    background: #f8fafc;
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--brand);
+    border-radius: 10px;
+}
+
+.ttdvr-details + .ttdvr-remarks {
+    margin-top: 14px;
+}
+
+.ttdvr-remarks h4 {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--faint);
+    margin-bottom: 6px;
+}
+
+.ttdvr-remarks p {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #334155;
+    margin-bottom: 8px;
+}
+
+.ttdvr-remarks p:last-child {
+    margin-bottom: 0;
+}
+
+/* ------------------------------------------------------------------ *
+ * Invalid / error body
+ * ------------------------------------------------------------------ */
+.ttdvr-invalid-body {
+    padding: 26px 24px;
+    text-align: center;
+}
+
+.ttdvr-invalid-body p {
+    font-size: 13.5px;
+    color: var(--muted);
+    line-height: 1.65;
+    max-width: 40ch;
+    margin: 14px auto 0;
+}
+
+.ttdvr-invalid-body strong {
+    color: var(--ink);
+    font-family: 'JetBrains Mono', 'SF Mono', Monaco, Menlo, Consolas, monospace;
+    font-size: 12.5px;
+}
+
+/* ------------------------------------------------------------------ *
+ * Trust line
+ * ------------------------------------------------------------------ */
+.ttdvr-trust {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 11.5px;
+    color: var(--faint);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+.ttdvr-trust svg {
+    width: 13px;
+    height: 13px;
+    stroke: var(--faint);
+}
+
+/* ------------------------------------------------------------------ *
+ * Responsive
+ * ------------------------------------------------------------------ */
+@media (max-width: 520px) {
+    .ttdvr-page {
+        padding: 32px 16px 56px;
+    }
+
+    .ttdvr-card-head,
+    .ttdvr-card-body {
+        padding-left: 22px;
+        padding-right: 22px;
+    }
+
+    .ttdvr-search-row {
+        flex-direction: column;
+    }
+
+    .ttdvr-btn-primary {
+        width: 100%;
+    }
+
+    .ttdvr-detail-row {
+        flex-direction: column;
+        gap: 3px;
+    }
+
+    .ttdvr-detail-row dd {
+        text-align: left;
+    }
+
+    .ttdvr-cat-chips {
+        justify-content: flex-start;
+    }
+}

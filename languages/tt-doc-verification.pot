@@ -1,0 +1,667 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: 24TT Document Verification Plugin\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-06-21 18:47+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.0; wp-6.8.1; php-8.3.7\n"
+"X-Domain: tt-doc-verification"
+
+#: 24tt-document-verification.php:811
+msgid "%d document added successfully."
+msgid_plural "%d documents added successfully."
+msgstr[0] ""
+msgstr[1] ""
+
+#: 24tt-document-verification.php:816
+msgid ""
+"%d document could not be added due to missing required fields or an error."
+msgid_plural ""
+"%d documents could not be added due to missing required fields or errors."
+msgstr[0] ""
+msgstr[1] ""
+
+#. Author of the plugin
+msgid "24 Tech Time"
+msgstr ""
+
+#: 24tt-document-verification.php:452
+msgid "24TT Document Verification"
+msgstr ""
+
+#: 24tt-document-verification.php:513
+msgid "24TT Document Verification Dashboard"
+msgstr ""
+
+#. Name of the plugin
+msgid "24TT Document Verification Plugin"
+msgstr ""
+
+#. Page title.
+#: 24tt-document-verification.php:453
+msgid "24TT Document Verifier"
+msgstr ""
+
+#. Description of the plugin
+msgid ""
+"A plugin to verify certificates, letters, and other documents issued by your "
+"institution, preventing counterfeit or untrue disseminations."
+msgstr ""
+
+#: 24tt-document-verification.php:344
+msgid ""
+"Add comprehensive details here. For letters, this could be a summary of "
+"content."
+msgstr ""
+
+#: 24tt-document-verification.php:97
+msgid "Add New"
+msgstr ""
+
+#. Parent slug.
+#. Page title.
+#: 24tt-document-verification.php:96 24tt-document-verification.php:475
+#: 24tt-document-verification.php:476
+msgid "Add New Document"
+msgstr ""
+
+#: 24tt-document-verification.php:152
+msgid "Add New Document Category"
+msgstr ""
+
+#: 24tt-document-verification.php:157
+msgid "Add or remove categories"
+msgstr ""
+
+#: 24tt-document-verification.php:641
+msgid "Add Row"
+msgstr ""
+
+#: 24tt-document-verification.php:288
+msgid "Additional Details"
+msgstr ""
+
+#: 24tt-document-verification.php:987
+msgid "Additional Details/Remarks:"
+msgstr ""
+
+#: 24tt-document-verification.php:282 24tt-document-verification.php:978
+msgid "Address:"
+msgstr ""
+
+#: 24tt-document-verification.php:148
+msgid "All Categories"
+msgstr ""
+
+#. Parent slug.
+#. Page title.
+#: 24tt-document-verification.php:95 24tt-document-verification.php:464
+#: 24tt-document-verification.php:465
+msgid "All Documents"
+msgstr ""
+
+#: 24tt-document-verification.php:290 24tt-document-verification.php:980
+msgid "Awarding Body / Issuing Authority:"
+msgstr ""
+
+#. Parent slug.
+#. Page title.
+#: 24tt-document-verification.php:486 24tt-document-verification.php:487
+#: 24tt-document-verification.php:574
+msgid "Bulk Add Documents"
+msgstr ""
+
+#: 24tt-document-verification.php:233 24tt-document-verification.php:563
+msgid "Business Letter"
+msgstr ""
+
+#. Page title.
+#: 24tt-document-verification.php:147 24tt-document-verification.php:498
+msgid "Categories"
+msgstr ""
+
+#: 24tt-document-verification.php:163
+msgid "Categories list"
+msgstr ""
+
+#: 24tt-document-verification.php:164
+msgid "Categories list navigation"
+msgstr ""
+
+#: 24tt-document-verification.php:958
+msgid "Categories:"
+msgstr ""
+
+#: 24tt-document-verification.php:602 24tt-document-verification.php:1010
+msgid "Category"
+msgstr ""
+
+#: 24tt-document-verification.php:224 24tt-document-verification.php:554
+msgid "Certificate of Completion"
+msgstr ""
+
+#: 24tt-document-verification.php:223 24tt-document-verification.php:553
+msgid "Certificate of Merit"
+msgstr ""
+
+#: 24tt-document-verification.php:158
+msgid "Choose from the most used"
+msgstr ""
+
+#: 24tt-document-verification.php:231 24tt-document-verification.php:561
+msgid "Company Resolution"
+msgstr ""
+
+#: 24tt-document-verification.php:230 24tt-document-verification.php:560
+msgid "Contract/Agreement"
+msgstr ""
+
+#: 24tt-document-verification.php:527
+msgid "Copy Shortcode"
+msgstr ""
+
+#: 24tt-document-verification.php:620 24tt-document-verification.php:682
+#: 24tt-document-verification.php:1009
+msgid "Course / Subject"
+msgstr ""
+
+#: 24tt-document-verification.php:295 24tt-document-verification.php:981
+msgid "Course / Subject:"
+msgstr ""
+
+#: 24tt-document-verification.php:341
+msgid ""
+"Course Details, Skills & Values Attained, and Tutors Remarks / Document "
+"Content Summary:"
+msgstr ""
+
+#: 24tt-document-verification.php:600
+msgid "Course/Subject"
+msgstr ""
+
+#: 24tt-document-verification.php:538
+msgid ""
+"Create a new WordPress page (e.g., \"Document Verification\") and paste the "
+"shortcode <code>[24tt_verify_document]</code> into its content."
+msgstr ""
+
+#: 24tt-document-verification.php:1012
+msgid "Date Added"
+msgstr ""
+
+#: 24tt-document-verification.php:277
+msgid "Date of Birth (Optional, for individuals):"
+msgstr ""
+
+#: 24tt-document-verification.php:977
+msgid "Date of Birth:"
+msgstr ""
+
+#: 24tt-document-verification.php:971
+msgid "Details:"
+msgstr ""
+
+#: 24tt-document-verification.php:338
+msgid "Direct link to the downloadable PDF document."
+msgstr ""
+
+#: 24tt-document-verification.php:597
+msgid "Doc ID"
+msgstr ""
+
+#: 24tt-document-verification.php:596
+msgid "Doc Title"
+msgstr ""
+
+#: 24tt-document-verification.php:599
+msgid "Doc Type"
+msgstr ""
+
+#: 24tt-document-verification.php:91 24tt-document-verification.php:117
+msgid "Document"
+msgstr ""
+
+#: 24tt-document-verification.php:92
+msgid "Document Archives"
+msgstr ""
+
+#: 24tt-document-verification.php:93
+msgid "Document Attributes"
+msgstr ""
+
+#. Parent slug.
+#: 24tt-document-verification.php:497
+msgid "Document Categories"
+msgstr ""
+
+#. Unique ID.
+#: 24tt-document-verification.php:185 24tt-document-verification.php:238
+msgid "Document Details"
+msgstr ""
+
+#: 24tt-document-verification.php:954
+msgid "Document Found:"
+msgstr ""
+
+#: 24tt-document-verification.php:610 24tt-document-verification.php:674
+#: 24tt-document-verification.php:1006
+msgid "Document ID"
+msgstr ""
+
+#: 24tt-document-verification.php:106
+msgid "Document Image"
+msgstr ""
+
+#: 24tt-document-verification.php:994
+msgid "Document not found or invalid ID."
+msgstr ""
+
+#: 24tt-document-verification.php:335
+msgid "Document PDF URL (e.g., Certificate PDF URL):"
+msgstr ""
+
+#: 24tt-document-verification.php:609 24tt-document-verification.php:673
+#: 24tt-document-verification.php:1005
+msgid "Document Title"
+msgstr ""
+
+#: 24tt-document-verification.php:1008
+msgid "Document Type"
+msgstr ""
+
+#: 24tt-document-verification.php:240 24tt-document-verification.php:979
+msgid "Document Type:"
+msgstr ""
+
+#: 24tt-document-verification.php:90
+msgid "Documents"
+msgstr ""
+
+#: 24tt-document-verification.php:118
+msgid "Documents for verification"
+msgstr ""
+
+#: 24tt-document-verification.php:112
+msgid "Documents list"
+msgstr ""
+
+#: 24tt-document-verification.php:113
+msgid "Documents list navigation"
+msgstr ""
+
+#: 24tt-document-verification.php:986
+msgid "Download PDF"
+msgstr ""
+
+#: 24tt-document-verification.php:99
+msgid "Edit Document"
+msgstr ""
+
+#: 24tt-document-verification.php:153
+msgid "Edit Document Category"
+msgstr ""
+
+#: 24tt-document-verification.php:329
+msgid "Effective Until Date (Optional):"
+msgstr ""
+
+#: 24tt-document-verification.php:985
+msgid "Effective Until:"
+msgstr ""
+
+#: 24tt-document-verification.php:272 24tt-document-verification.php:976
+msgid "Email:"
+msgstr ""
+
+#: 24tt-document-verification.php:880
+msgid "Enter Document ID / Reference Number / Certificate ID:"
+msgstr ""
+
+#: 24tt-document-verification.php:114
+msgid "Filter documents list"
+msgstr ""
+
+#: 24tt-document-verification.php:537
+msgid ""
+"For entering multiple documents at once, use the new <strong>24TT Document "
+"Verifier > Bulk Add Documents</strong> page."
+msgstr ""
+
+#: 24tt-document-verification.php:518
+msgid "Frontend Verification Shortcode"
+msgstr ""
+
+#: 24tt-document-verification.php:533
+msgid "Getting Started"
+msgstr ""
+
+#: 24tt-document-verification.php:535
+msgid ""
+"Go to <strong>24TT Document Verifier > Categories</strong> to add categories "
+"for your documents (e.e., Certificate, Letter, Article)."
+msgstr ""
+
+#: 24tt-document-verification.php:300 24tt-document-verification.php:982
+msgid "Grade:"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://24techtime.com"
+msgstr ""
+
+#. URI of the plugin
+msgid "https://24techtime.com/document-verification"
+msgstr ""
+
+#: 24tt-document-verification.php:973
+msgid "ID:"
+msgstr ""
+
+#: 24tt-document-verification.php:110
+msgid "Insert into document"
+msgstr ""
+
+#: 24tt-document-verification.php:227 24tt-document-verification.php:557
+msgid "Invoice"
+msgstr ""
+
+#: 24tt-document-verification.php:601 24tt-document-verification.php:1011
+msgid "Issued Date"
+msgstr ""
+
+#: 24tt-document-verification.php:324 24tt-document-verification.php:984
+msgid "Issued Date:"
+msgstr ""
+
+#: 24tt-document-verification.php:332
+msgid "Leave blank if the document does not expire."
+msgstr ""
+
+#: 24tt-document-verification.php:222 24tt-document-verification.php:552
+msgid "Letter"
+msgstr ""
+
+#: 24tt-document-verification.php:225 24tt-document-verification.php:555
+msgid "Memorandum of Understanding"
+msgstr ""
+
+#: 24tt-document-verification.php:536
+msgid ""
+"Navigate to <strong>24TT Document Verifier > Add New Document</strong> to "
+"add individual documents with their unique IDs and details."
+msgstr ""
+
+#: 24tt-document-verification.php:98
+msgid "New Document"
+msgstr ""
+
+#: 24tt-document-verification.php:151
+msgid "New Document Category Name"
+msgstr ""
+
+#: 24tt-document-verification.php:162
+msgid "No categories"
+msgstr ""
+
+#: 24tt-document-verification.php:161
+msgid "No Categories Found"
+msgstr ""
+
+#: 24tt-document-verification.php:1045
+msgid "No Category"
+msgstr ""
+
+#: 24tt-document-verification.php:104
+msgid "No documents found"
+msgstr ""
+
+#: 24tt-document-verification.php:105
+msgid "No documents found in Trash"
+msgstr ""
+
+#: 24tt-document-verification.php:821
+msgid "No documents submitted for bulk upload."
+msgstr ""
+
+#: 24tt-document-verification.php:232 24tt-document-verification.php:562
+msgid "Offer"
+msgstr ""
+
+#: 24tt-document-verification.php:234 24tt-document-verification.php:564
+msgid "Other (specify below)"
+msgstr ""
+
+#: 24tt-document-verification.php:149
+msgid "Parent Category"
+msgstr ""
+
+#: 24tt-document-verification.php:150
+msgid "Parent Category:"
+msgstr ""
+
+#: 24tt-document-verification.php:94
+msgid "Parent Document:"
+msgstr ""
+
+#: 24tt-document-verification.php:529
+msgid ""
+"Paste this shortcode into the content area of any page or post where you "
+"want the verification form to appear."
+msgstr ""
+
+#: 24tt-document-verification.php:319 24tt-document-verification.php:983
+msgid "Performance (%):"
+msgstr ""
+
+#: 24tt-document-verification.php:267 24tt-document-verification.php:975
+msgid "Phone:"
+msgstr ""
+
+#: 24tt-document-verification.php:905
+msgid "Please enter a verification ID."
+msgstr ""
+
+#: 24tt-document-verification.php:159
+msgid "Popular Categories"
+msgstr ""
+
+#: 24tt-document-verification.php:88
+msgctxt "Post Type General Name"
+msgid "Documents"
+msgstr ""
+
+#: 24tt-document-verification.php:89
+msgctxt "Post Type Singular Name"
+msgid "Document"
+msgstr ""
+
+#: 24tt-document-verification.php:226 24tt-document-verification.php:556
+msgid "Proposal"
+msgstr ""
+
+#: 24tt-document-verification.php:539
+msgid "Publish the page and test the verification process on your frontend!"
+msgstr ""
+
+#: 24tt-document-verification.php:229 24tt-document-verification.php:559
+msgid "Quotation"
+msgstr ""
+
+#: 24tt-document-verification.php:228 24tt-document-verification.php:558
+msgid "Receipt"
+msgstr ""
+
+#: 24tt-document-verification.php:598
+msgid "Recipient"
+msgstr ""
+
+#: 24tt-document-verification.php:260
+msgid "Recipient Information"
+msgstr ""
+
+#: 24tt-document-verification.php:611 24tt-document-verification.php:675
+#: 24tt-document-verification.php:1007
+msgid "Recipient Name"
+msgstr ""
+
+#: 24tt-document-verification.php:262
+msgid "Recipient Name (Individual or Organization):"
+msgstr ""
+
+#: 24tt-document-verification.php:974
+msgid "Recipient Name:"
+msgstr ""
+
+#: 24tt-document-verification.php:633 24tt-document-verification.php:690
+msgid "Remove"
+msgstr ""
+
+#: 24tt-document-verification.php:108
+msgid "Remove document image"
+msgstr ""
+
+#: 24tt-document-verification.php:642
+msgid "Save All Documents"
+msgstr ""
+
+#: 24tt-document-verification.php:160
+msgid "Search Categories"
+msgstr ""
+
+#: 24tt-document-verification.php:103
+msgid "Search Document"
+msgstr ""
+
+#: 24tt-document-verification.php:754
+msgid "Security check failed. Please try again."
+msgstr ""
+
+#: 24tt-document-verification.php:624 24tt-document-verification.php:664
+msgid "Select Category"
+msgstr ""
+
+#: 24tt-document-verification.php:221 24tt-document-verification.php:551
+msgid "Select Document Type"
+msgstr ""
+
+#: 24tt-document-verification.php:303
+msgid "Select Grade"
+msgstr ""
+
+#: 24tt-document-verification.php:249
+msgid ""
+"Select the type of document. If \"Other\", specify in the field next to it."
+msgstr ""
+
+#: 24tt-document-verification.php:156
+msgid "Separate categories with commas"
+msgstr ""
+
+#: 24tt-document-verification.php:107
+msgid "Set document image"
+msgstr ""
+
+#: 24tt-document-verification.php:248
+msgid "Specify Document Type"
+msgstr ""
+
+#: 24tt-document-verification.php:618 24tt-document-verification.php:680
+msgid "Specify Other"
+msgstr ""
+
+#: 24tt-document-verification.php:145
+msgctxt "Taxonomy General Name"
+msgid "Document Categories"
+msgstr ""
+
+#: 24tt-document-verification.php:146
+msgctxt "Taxonomy Singular Name"
+msgid "Document Category"
+msgstr ""
+
+#: 24tt-document-verification.php:256
+msgid "This is the unique ID used for verification."
+msgstr ""
+
+#: 24tt-document-verification.php:100
+msgid "Update Document"
+msgstr ""
+
+#: 24tt-document-verification.php:154
+msgid "Update Document Category"
+msgstr ""
+
+#: 24tt-document-verification.php:111
+msgid "Uploaded to this document"
+msgstr ""
+
+#: 24tt-document-verification.php:109
+msgid "Use as document image"
+msgstr ""
+
+#: 24tt-document-verification.php:519
+msgid ""
+"Use the following shortcode on any page or post to display the document "
+"verification form:"
+msgstr ""
+
+#: 24tt-document-verification.php:575
+msgid ""
+"Use this page to quickly add multiple documents. Fill in the rows below. You "
+"can add or remove rows as needed."
+msgstr ""
+
+#: 24tt-document-verification.php:955
+msgid "VALID"
+msgstr ""
+
+#: 24tt-document-verification.php:253
+msgid "Verification ID (Certificate ID, Ref. No., Receipt No., etc.):"
+msgstr ""
+
+#: 24tt-document-verification.php:955
+msgid "Verification Status:"
+msgstr ""
+
+#: 24tt-document-verification.php:885
+msgid "Verify"
+msgstr ""
+
+#: 24tt-document-verification.php:877
+msgid "Verify Document"
+msgstr ""
+
+#: 24tt-document-verification.php:101
+msgid "View Document"
+msgstr ""
+
+#: 24tt-document-verification.php:155
+msgid "View Document Category"
+msgstr ""
+
+#: 24tt-document-verification.php:986
+msgid "View Document:"
+msgstr ""
+
+#: 24tt-document-verification.php:102
+msgid "View Documents"
+msgstr ""
+
+#: 24tt-document-verification.php:514
+msgid ""
+"Welcome to the 24TT Document Verification Plugin dashboard. Here you can "
+"manage your verifiable documents and access important plugin information."
+msgstr ""
+
+#: 24tt-document-verification.php:759
+msgid "You do not have sufficient permissions to add documents."
+msgstr ""
